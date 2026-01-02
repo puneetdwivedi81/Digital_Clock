@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.section-card{
+    background-image: url('morning.avif');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+
+}
+.digital-clock{
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    top: 250px;
+
+
+
+
+}
+h1{
+
+    color: rgba(128, 0, 128, 0.582);
+    font-size: 60px;
+    -webkit-text-stroke-width: 2px;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 1px black;
+    -webkit-text-stroke-color: #fff;
+    margin-bottom: 20px;
+
+
+}
+.clock{
+    color: #fff;
+    font-size: 30px;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+
+    margin-top: 30px;
+    align-items: center;
+    text-align: center;
+
+}
+
+.time-text{
+    height: 100px;
+    width: 120px;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bolder;
+    align-items: center;
+    /* display: block; */
+    background-color: rgba(102, 0, 255, 0.566);;
+}
+.time{
+    display: flex;
+    justify-content: center;
+    text-transform: uppercase;
+ 
+    background-color: rgba(6, 2, 111, 0.804);
+    font-size: 20px;
+    width: 120px; 
+    
+    padding: 10px 20px;
+}
+
+
+#apm{
+
+    background-color: green;
+
+
+
+}
+#last-span{
+     background-color: rgba(102, 0, 255, 0);;
+
+}
